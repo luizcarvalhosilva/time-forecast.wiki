@@ -15,6 +15,7 @@
 
 <p align="left">
   <a href="https://openweathermap.org/api/one-call-3" target="_blank">Api OpenWeather</a>
+  <a href="https://flagpedia.net/download/api" target="_blank">Api da Flagpedia</a>
 </p>
 
 ###
