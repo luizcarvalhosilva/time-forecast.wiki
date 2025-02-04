@@ -14,7 +14,7 @@
 ###
 
 <p align="left">
-  <a href="https://openweathermap.org/api/one-call-3" target="blank">Api OpenWeather</a>
+  <a href="https://openweathermap.org/api/one-call-3" target="_blank">Api OpenWeather</a>
 </p>
 
 ###
