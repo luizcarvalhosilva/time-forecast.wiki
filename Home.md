@@ -19,3 +19,9 @@
 </p>
 
 ###
+
+<p align="left">
+  <a href="https://flagpedia.net/download/api" target="_blank">Api da Flagpedia</a>
+</p>
+
+###
